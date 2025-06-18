@@ -35,6 +35,7 @@ function! copilot_chat#buffer#create() abort
   setlocal bufhidden=hide
   setlocal noswapfile
   setlocal filetype=copilot_chat
+  setlocal rnu
   if s:copilot_list_chat_buffer == 0
     setlocal nobuflisted
   endif
