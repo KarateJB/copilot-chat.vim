@@ -1,6 +1,6 @@
 vim9script
 
-setlocal wrap nonumber norelativenumber nobreakindent
+setlocal wrap nonumber nobreakindent
 
 if exists('g:copilot_chat_disable_mappings') && g:copilot_chat_disable_mappings == 1
   finish

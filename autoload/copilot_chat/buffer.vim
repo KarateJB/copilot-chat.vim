@@ -42,6 +42,7 @@ export def Create(): void
   setlocal buftype=nofile
   setlocal bufhidden=hide
   setlocal noswapfile
+  setlocal rnu
   setlocal filetype=copilot_chat
   if !copilot_list_chat_buffer
     setlocal nobuflisted
